@@ -23,5 +23,7 @@
       "license_evidence": "https://commons.wikimedia.org/wiki/Commons:Project_scope",
       "note": "逐件核对授权和地区适用性；网页观看，不是 MacCMS 接口。"
     }
-  ]
+  ],
+  "sources": [],
+  "source_format": "[{name,url}] (HTTPS; authorized sources only)"
 }
