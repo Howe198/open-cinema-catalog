@@ -25,5 +25,31 @@
     }
   ],
   "sources": [],
-  "source_format": "[{name,url}] (HTTPS; authorized sources only)"
+  "source_format": "[{name,url}] (HTTPS; authorized sources only)",
+  "tvbox_subscriptions": [
+    {
+      "name": "qist 家庭合集",
+      "verification": "unverified",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "type": "tvbox_config"
+    },
+    {
+      "name": "肥猫",
+      "verification": "unverified",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/feimao.json",
+      "type": "tvbox_config"
+    },
+    {
+      "name": "王二小",
+      "verification": "unverified",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/wangerxiao.json",
+      "type": "tvbox_config"
+    },
+    {
+      "name": "4K 小盒子",
+      "verification": "unverified",
+      "url": "https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json",
+      "type": "tvbox_config"
+    }
+  ]
 }
