@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "kind": "official_web_catalog",
+  "items": [
+    {
+      "name": "WikiFlix — 公开授权及公版电影",
+      "url": "https://commons.wikimedia.org/wiki/User:Spinster/WikiFlix",
+      "type": "official_web_catalog",
+      "license_evidence": "https://commons.wikimedia.org/wiki/User:Spinster/WikiFlix",
+      "note": "按每个条目检查当地版权状态。网页观看，不是 MacCMS 接口。"
+    },
+    {
+      "name": "Blender Studio 开放电影",
+      "url": "https://studio.blender.org/films/",
+      "type": "official_web_catalog",
+      "license_evidence": "https://studio.blender.org/projects/spring/pages/about/",
+      "note": "开放电影目录，按作品核验授权及播放权限；网页观看，不是 MacCMS 接口。"
+    },
+    {
+      "name": "Wikimedia Commons 公版影片",
+      "url": "https://commons.wikimedia.org/wiki/Category:Videos_of_films_in_the_public_domain",
+      "type": "official_web_catalog",
+      "license_evidence": "https://commons.wikimedia.org/wiki/Commons:Project_scope",
+      "note": "逐件核对授权和地区适用性；网页观看，不是 MacCMS 接口。"
+    }
+  ]
+}
